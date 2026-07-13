@@ -1,0 +1,11 @@
+function(colorcore_find_dependencies)
+    find_package(Qt6 REQUIRED COMPONENTS Widgets)
+    find_package(OpenCV REQUIRED COMPONENTS core imgcodecs imgproc)
+
+    if(COLORCORE_ENABLE_TESTS)
+        find_package(GTest CONFIG QUIET)
+        if(NOT GTest_FOUND)
+            find_package(GTest REQUIRED)
+        endif()
+    endif()
+endfunction()

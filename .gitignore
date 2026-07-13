@@ -1,0 +1,8 @@
+build/
+.vs/
+out/
+CMakeUserPresets.json
+*.user
+*.suo
+*.ninja_deps
+*.ninja_log
